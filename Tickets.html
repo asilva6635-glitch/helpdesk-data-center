@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="title" content="Consultar Tickets">
+    <meta name="description" content="Visualización de tickets registrados en el sistema">
+    <title>Consultar Tickets</title>
+</head>
+<body>
+
+<header>
+    <h1>Tickets Registrados</h1>
+    <p>Consulta de incidencias técnicas</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="registrar-incidencia.html">Registrar Incidencia</a></li>
+        <li><a href="consultar-tickets.html">Consultar Tickets</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section>
+        <h2>Listado de Tickets</h2>
+        <article>
+            <h3>Tabla de incidencias</h3>
+            <table>
+                <caption>Tickets del sistema de soporte técnico</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Código</th>
+                        <th scope="col">Título</th>
+                        <th scope="col">Categoría</th>
+                        <th scope="col">Prioridad</th>
+                        <th scope="col">Estado</th>
+                        <th scope="col">Fecha</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">T-101</th>
+                        <td>No conecta WiFi</td>
+                        <td>Red</td>
+                        <td>Alta</td>
+                        <td>Abierto</td>
+                        <td>10/06/2026</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">T-102</th>
+                        <td>PC no enciende</td>
+                        <td>Hardware</td>
+                        <td>Media</td>
+                        <td>En proceso</td>
+                        <td>11/06/2026</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">T-103</th>
+                        <td>Error en software contable</td>
+                        <td>Software</td>
+                        <td>Alta</td>
+                        <td>Abierto</td>
+                        <td>12/06/2026</td>
+                    </tr>
+                </tbody>
+            </table>
+        </article>
+    </section>
+
+    <section>
+        <h2>Estados de atención</h2>
+        <article>
+            <h3>Definición de estados</h3>
+            <ul>
+                <li><strong>Abierto:</strong> Incidencia registrada y pendiente.</li>
+                <li><strong>En proceso:</strong> Incidencia en revisión por soporte.</li>
+                <li><strong>Cerrado:</strong> Incidencia solucionada.</li>
+            </ul>
+            <p><a href="registrar-incidencia.html">Registrar una nueva incidencia</a></p>
+        </article>
+    </section>
+</main>
+
+<aside>
+    <h2>Notas</h2>
+    <p>Las tablas permiten organizar todas las incidencias y su estado.</p>
+</aside>
+
+<footer>
+    <p>&copy; 2026 Sistema Soporte Técnico</p>
+</footer>
+
+</body>
+</html>

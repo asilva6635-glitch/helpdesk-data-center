@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="title" content="Registrar Incidencia">
+    <meta name="description" content="Formulario para registrar incidencias técnicas">
+    <title>Registrar Incidencia</title>
+</head>
+<body>
+
+<header>
+    <h1>Registrar Nueva Incidencia</h1>
+    <p>Formulario de reporte de problemas técnicos</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="registrar-incidencia.html">Registrar Incidencia</a></li>
+        <li><a href="consultar-tickets.html">Consultar Tickets</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section>
+        <h2>Formulario de Registro</h2>
+        <article>
+            <h3>Datos del solicitante</h3>
+            <p>Complete los datos del usuario que reporta la incidencia.</p>
+        </article>
+
+        <form action="consultar-tickets.html" method="get">
+            <fieldset>
+                <legend>Información del usuario</legend>
+                <p>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </p>
+                <p>
+                    <label for="correo">Correo:</label>
+                    <input type="email" id="correo" name="correo" required>
+                </p>
+                <p>
+                    <label for="area">Área:</label>
+                    <input type="text" id="area" name="area" required>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Detalles de la incidencia</legend>
+                <p>
+                    <label for="titulo">Título del problema:</label>
+                    <input type="text" id="titulo" name="titulo" required>
+                </p>
+                <p>
+                    <label for="categoria">Categoría:</label>
+                    <select id="categoria" name="categoria" required>
+                        <option value="">Seleccione</option>
+                        <option value="hardware">Hardware</option>
+                        <option value="software">Software</option>
+                        <option value="red">Red</option>
+                    </select>
+                </p>
+                <fieldset>
+                    <legend>Prioridad</legend>
+                    <p><input type="radio" id="alta" name="prioridad" value="Alta" required><label for="alta">Alta</label></p>
+                    <p><input type="radio" id="media" name="prioridad" value="Media"><label for="media">Media</label></p>
+                    <p><input type="radio" id="baja" name="prioridad" value="Baja"><label for="baja">Baja</label></p>
+                </fieldset>
+                <p>
+                    <label for="descripcion">Descripción:</label>
+                    <textarea id="descripcion" name="descripcion" rows="6" required></textarea>
+                </p>
+            </fieldset>
+
+            <p>
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpiar</button>
+            </p>
+        </form>
+    </section>
+</main>
+
+<aside>
+    <h2>Notas</h2>
+    <p>Describa el problema con detalles claros para agilizar la atención.</p>
+</aside>
+
+<footer>
+    <p>&copy; 2026 Sistema Soporte Técnico</p>
+</footer>
+
+</body>
+</html>
