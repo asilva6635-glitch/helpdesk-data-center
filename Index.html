@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="title" content="Panel Soporte Técnico">
+  <meta name="description" content="Panel principal del sistema de soporte técnico">
+  <title>Panel de Control Soporte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="container">
+      <span class="header-label">Universidad Técnica de Manabí</span>
+      <h1>Panel de Control - Soporte Técnico</h1>
+      <p>Resumen general de incidentes del sistema de gestión de soporte técnico.</p>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a class="brand" href="index.html">Soporte Técnico</a>
+      <ul class="nav-menu">
+        <li><a class="nav-link active" href="index.html">Inicio</a></li>
+        <li><a class="nav-link" href="reportar.html">Registrar Incidencia</a></li>
+        <li><a class="nav-link" href="tickets.html">Consultar Tickets</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container page-layout">
+    <main class="content-area">
+      <section class="section">
+        <h2>Bienvenida</h2>
+        <article class="ticket-card">
+          <div class="ticket-header">
+            <h3>Introducción al sistema</h3>
+            <span class="badge badge-low">Activo</span>
+          </div>
+          <p>Bienvenido al panel de soporte técnico, donde podrás consultar y gestionar las incidencias reportadas.</p>
+        </article>
+      </section>
+
+      <section class="section">
+        <h2>Resumen de incidencias</h2>
+        <p>Indicadores principales del estado actual de los reportes registrados.</p>
+
+        <div class="dashboard-grid">
+          <article class="metric-card">
+            <span class="metric-number">2</span>
+            <h3>Incidencias abiertas</h3>
+            <p>Pendientes de revisión inicial.</p>
+          </article>
+
+          <article class="metric-card">
+            <span class="metric-number">3</span>
+            <h3>En proceso</h3>
+            <p>Atendidas por el área de soporte.</p>
+          </article>
+
+          <article class="metric-card">
+            <span class="metric-number">4</span>
+            <h3>Cerradas</h3>
+            <p>Incidencias solucionadas.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Accesos rápidos</h2>
+        <p>Opciones principales para registrar y revisar incidencias técnicas.</p>
+
+        <div class="component-row">
+          <a class="btn btn-primary" href="reportar.html">Agregar nueva incidencia</a>
+          <a class="btn btn-secondary" href="tickets.html">Revisar tickets existentes</a>
+        </div>
+      </section>
+    </main>
+
+    <aside class="sidebar">
+      <div class="alert alert-warning">
+        <strong>Recomendaciones:</strong> proporcione información clara en cada reporte para una atención más rápida.
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2026 Sistema Soporte Técnico | Unidad III</p>
+  </footer>
+
+</body>
+</html>
